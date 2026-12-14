@@ -1,0 +1,10 @@
+# Static single-page site: no framework, no package manager, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# The page is committed as "index.html.html", so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/index.html.html"
+  status = 200
